@@ -1,0 +1,21 @@
+# Local environments and IDE files
+.idea/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Training data and generated reports
+data/
+reports/
+
+# Transformer/model weights and local checkpoints (too large for normal GitHub storage)
+intent_issue_category_model/
+sentiment_model_binary/
+*.pt
+*.safetensors
+
+# Archives and duplicate working copies
+*.rar
+New folder/
+Project/
